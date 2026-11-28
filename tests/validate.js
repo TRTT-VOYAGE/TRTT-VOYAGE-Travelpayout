@@ -24,6 +24,7 @@ assert.ok(html.includes('Affiliate disclosure') && html.includes('https://trttvo
 assert.ok(html.includes('id="partner-grid"') && html.includes('id="partner-search"'));
 assert.ok(app.includes('sponsored nofollow noopener noreferrer') && app.includes('partner.shortUrl'));
 assert.ok(app.includes("data.partners.length !== 40"));
+assert.ok(app.includes("filters.querySelector('[data-category=\"All\"]')") && app.includes("activeCategory = 'All'"), 'All-services filter must be interactive');
 assert.ok(css.includes(':focus-visible') && css.includes('prefers-reduced-motion'));
 assert.ok(!html.includes('http://') && !app.includes('innerHTML'));
 console.log('PASS: 40 active partner records, 43-entry source accounting, marker/trs preservation, HTTPS, GigSky exclusion, disclosure, safe DOM rendering and accessibility hooks.');
