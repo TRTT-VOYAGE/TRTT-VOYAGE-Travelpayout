@@ -22,6 +22,16 @@
   }
 
   function buildFilters(categories) {
+    const allButton = filters.querySelector('[data-category="All"]');
+    allButton.addEventListener('click', function () {
+      activeCategory = 'All';
+      filters.querySelectorAll('button').forEach(function (item) {
+        const selected = item.dataset.category === 'All';
+        item.classList.toggle('is-active', selected);
+        item.setAttribute('aria-pressed', String(selected));
+      });
+      render();
+    });
     categories.forEach(function (category) {
       const button = element('button', 'filter-chip', category);
       button.type = 'button';
