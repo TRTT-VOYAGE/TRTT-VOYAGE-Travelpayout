@@ -10,6 +10,7 @@
 - [Diamond King Command Center](https://github.com/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6) — canonical coordination, project memory, decisions and affiliate source-register reference.
 - [Diamond Raja & Diamond King Learning Journey](https://github.com/TRTT-VOYAGE/diamond-raja-diamond-king-learning-journey) — curated learning and idea module.
 - [Travelpayout repository](https://github.com/TRTT-VOYAGE/Travelpayout) — this travel partner directory.
+- [TRTT Voyage Amazon Picks](https://github.com/TRTT-VOYAGE/AMAZON) — six-item Owner-approved Amazon catalog.
 
 ## Module responsibility
 
