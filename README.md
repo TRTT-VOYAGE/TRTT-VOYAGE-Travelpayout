@@ -54,3 +54,6 @@ TRTT Voyage · ONE TEAM. ONE VISION. ONE JOURNEY.
 ## Diamond King connected project bridge
 
 Travelpayout is the travel partner module in DR-TRTT-OPS-001, coordinated by [Diamond King Command Center](https://github.com/TRTT-VOYAGE/trttvoyage-diamond-king-chatgpt-6). The connected [Learning Journey](https://github.com/TRTT-VOYAGE/diamond-raja-diamond-king-learning-journey) owns its separate learning and idea records. See [the bridge guide](docs/DIAMOND-KING-BRIDGE-001.md) for shared record fields, data ownership and synchronization boundaries.
+
+
+The connected [Amazon Picks hub](https://github.com/TRTT-VOYAGE/AMAZON) is a separate six-item catalog; it retains its own approved product allowlist and affiliate disclosure. See the [Diamond King bridge guide](docs/DIAMOND-KING-BRIDGE-001.md).
